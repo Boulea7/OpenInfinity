@@ -4,215 +4,61 @@
 
 # OpenInfinity
 
-**安全・透明・高機能なブラウザ新規タブ拡張機能**
-
-Infinity New Tab Pro のオープンソース・プライバシー優先の代替品
-
-<br/>
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-0d0d0d?style=flat-square)](LICENSE)
-[![Chrome Extension](https://img.shields.io/badge/Chrome-Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](#)
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-18c964?style=flat-square)](#コントリビューション)
-[![Stars](https://img.shields.io/github/stars/Boulea7/OpenInfinity?style=flat-square&color=f0a500)](https://github.com/Boulea7/OpenInfinity/stargazers)
-
-<br/>
-
-[中文](./README.md) · [English](./README_EN.md) · [バグ報告](https://github.com/Boulea7/OpenInfinity/issues) · [機能提案](https://github.com/Boulea7/OpenInfinity/discussions)
+[简体中文](README.md) · [繁體中文](README_ZH-TW.md) · [English](README_EN.md) · [日本語](README_JA.md) · [Русский](README_RU.md)
 
 </div>
 
----
+OpenInfinity は、Infinity New Tab Pro のようなレイアウトで Chrome の新しいタブを使える拡張機能です。よく見るサイトをフォルダーにまとめたり、検索エンジンを追加したり、タスクや Markdown 形式のメモを書き留めたりできます。
 
-## なぜ OpenInfinity が必要か
+## ソースからインストールする
 
-2025年、**430万ユーザー・評価4.9/5** を誇った Infinity New Tab Pro に **ShadyPanda マルウェア**が発見されました：
-
-- 検索結果をアフィリエイトネットワークに無断転送
-- 閲覧履歴と Cookie の静かな窃取
-- 広告ブロッカーやセキュリティ拡張機能のリモート無効化
-
-OpenInfinity はその答えです：**同等の機能を持ち、完全オープンソースで、一切のトラッキングなし。**
-
----
-
-## プレビュー
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  🔍  検索...                                ⛅ 22°C    │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│   [GitHub] [Gmail] [YouTube] [Notion]  [+]              │
-│   [Figma]  [Vercel] [Claude]  [Reddit]                   │
-│   📁 仕事   📁 勉強                                       │
-│                                                          │
-├─────────────────────────────────────────────────────────┤
-│  [Todo] [メモ] [天気] [ブックマーク] [履歴]        ⚙️    │
-└─────────────────────────────────────────────────────────┘
-```
-
----
-
-## 主な機能
-
-### アイコンとナビゲーション
-
-- **スマートグリッド**：iOS風ドラッグ&ドロップ並び替え、500msホバーでフォルダに自動合体
-- **100以上のプリセット**：人気サイトをワンクリックで追加
-- **カスタムアイコン**：URL・絵文字・テキスト・ローカル画像に対応
-- **クイック追加**：どのページからでも `Ctrl+Shift+A` で現在のサイトを即座に追加
-
-### 壁紙エンジン
-
-| ソース | 説明 |
-|--------|------|
-| Unsplash | 高品質写真、キーワード検索対応 |
-| Pexels | 商用利用可能な無料画像 |
-| Bing デイリー | Microsoftの毎日のおすすめ画像 |
-| Wallhaven | アニメ・風景・写真 |
-| ローカル画像 | 自分の画像を使用 |
-| 単色 / グラデーション | ミニマルな背景 |
-
-### サイドバーウィジェット
-
-- **Todo リスト**：サブタスク・優先度・期限設定
-- **Markdown メモ**：CodeMirror シンタックスハイライト、リアルタイムプレビュー、ピン固定
-- **天気**：Open-Meteo / QWeather / OpenWeatherMap から選択
-- **ブックマーク**：Chrome ブックマークのビジュアル管理
-- **閲覧履歴**：検索・削除機能付き
-- **拡張機能管理**：インストール済み拡張の有効/無効を一元管理
-
-### 検索
-
-- Google・Baidu・Bing・DuckDuckGo・Brave などに対応
-- 任意の検索エンジンをカスタム追加可能
-- 検索URLは常に可視化 — ハイジャックは一切なし
-
-### カスタマイズ
-
-- ライト / ダーク テーマ + システム自動追従
-- 時計スタイル（デジタル・アナログ・ミニマル）+ 複数タイムゾーン
-- レイアウト（列数・アイコンサイズ・間隔）のカスタマイズ
-- ミニマルモード（検索とアイコンのみ表示）
-- アニメーション切替（低スペック端末にも対応）
-- 国際化：中国語・英語・日本語
-
----
-
-## プライバシーの約束
-
-OpenInfinity は**絶対に**：
-
-- ユーザーデータや行動ログを収集しない
-- 自社サーバーに接続しない（バックエンドなし・アカウント不要）
-- 広告・プロモーション・アフィリエイトリンクを挿入しない
-- 検索やナビゲーションをハイジャックしない
-- Google Analytics や第三者トラッキングを使用しない
-
-OpenInfinity が**保証すること**：
-
-- コードは100%オープンソースで誰でも監査可能
-- すべてのデータはローカルの IndexedDB にのみ保存
-- すべてのネットワーク権限は**オプション**（機能使用時のみ要求）
-- インストール時に必要な権限は `storage` + `alarms` の2つのみ
-
----
-
-## クイックスタート
-
-### 方法1：Chrome Web Store（近日公開）
-
-> 審査準備中です。しばらくお待ちください。
-
-### 方法2：手動インストール（今すぐ利用可能）
+Node.js と npm を用意し、次のコマンドを実行します。
 
 ```bash
-# 1. リポジトリをクローン
 git clone https://github.com/Boulea7/OpenInfinity.git
 cd OpenInfinity
-
-# 2. 依存関係をインストール
-npm install
-
-# 3. ビルド
+npm ci
 npm run build
 ```
 
-Chrome での設定：
-1. `chrome://extensions` を開く
-2. 右上の**デベロッパーモード**を有効化
-3. **パッケージ化されていない拡張機能を読み込む**をクリック
-4. `dist/` ディレクトリを選択
+1. `chrome://extensions` で**デベロッパー モード**を有効にし、**パッケージ化されていない拡張機能を読み込む**をクリックして、生成された `dist/` を選びます。
+2. 新しいタブで ∞ をクリックします。初期表示は簡体字中国語です。**设置 → 通用设置 → 语言 → English** で英語に切り替えられます。
+3. HTTP または HTTPS のページを開き、ツールバーの OpenInfinity をクリックします。タブへのアクセスを求められたら許可します。タイトルを確認し、文字、ファビコン、手元の画像からアイコンを選んで追加します。新しいタブからそのアイコンで元のページに戻れるか確認してください。
 
-新しいタブが即座に置き換わります。
+`Ctrl+Shift+A`（macOS では `Command+Shift+A`）も使えます。ほかの操作と重なる場合は `chrome://extensions/shortcuts` で割り当てを確認してください。
 
-### 開発環境
+<details>
+<summary>レイアウト例</summary>
 
-```bash
-npm run dev        # ホットリロード付き開発サーバー
-npm run type-check # TypeScript型チェック
-npm run lint       # ESLint
-npm run build      # 本番ビルド
+```text
+┌────────────────────────────────────────────────────────┐
+│                      ∞     検索 …                      │
+│                                                        │
+│  [GitHub]    [Gmail]    [YouTube]    [Notion]    [+]   │
+│                                                        │
+│     タスク    メモ    ブックマーク    履歴    設定     │
+└────────────────────────────────────────────────────────┘
 ```
 
----
+</details>
 
-## 技術スタック
+## 新しいタブを使いこなす
 
-| カテゴリ | 技術 |
-|----------|------|
-| フレームワーク | React 18 + TypeScript 5 |
-| ビルド | Vite 5 |
-| 状態管理 | Zustand |
-| スタイリング | Tailwind CSS |
-| ストレージ | IndexedDB + Dexie.js |
-| エディター | CodeMirror 6 |
-| ドラッグ&ドロップ | dnd-kit |
-| リッチテキスト | TipTap |
-| 国際化 | i18next |
-| 標準 | Manifest V3 |
+| 目的 | 操作 |
+| --- | --- |
+| サイトを整理する | 一覧からサイトを追加し、ドラッグで並べ替えます。列数や間隔も調整できます。 |
+| ページを探す | Google、Baidu、Bing、DuckDuckGo を切り替えたり、ブックマークや履歴を開いたりできます。 |
+| 外観を変える | ライト・ダークテーマ、時計のスタイル、手元の壁紙を選べます。Unsplash、Pexels、Wallhaven の画像も利用できます。 |
+| 天気を調べる | Open-Meteo、QWeather、OpenWeatherMap から選べます。 |
 
----
+## 権限とバックアップ
 
-## 競合比較
+[Manifest V3 の定義](manifest.json)で必須の権限は `storage` と `alarms` です。タブ、ブックマーク、履歴、拡張機能の管理、記載されたホストへのアクセスは任意です。検索語は選択した検索エンジンに送信されます。オンラインの壁紙、ファビコン、天気の取得でも外部サービスと通信する場合があります。一部のサービスには [.env.example](.env.example) に沿った設定が必要です。クライアントに組み込まれた `VITE_*` の値は読み取れるため、秘密鍵を設定したり、機密情報を含むビルドを配布したりしないでください。
 
-| 製品 | 機能 | プライバシー | オープンソース | 日本語対応 |
-|------|------|------------|--------------|----------|
-| Infinity New Tab Pro | ⭐⭐⭐⭐⭐ | ❌ マルウェア | ❌ | ✅ |
-| Momentum | ⭐⭐ | ⭐⭐⭐⭐ | ❌ | ❌ |
-| Tabliss | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ✅ | 限定的 |
-| **OpenInfinity** | **⭐⭐⭐⭐⭐** | **⭐⭐⭐⭐⭐** | **✅** | **✅** |
+アイコンやメモ、設定の保存には IndexedDB、localStorage、Chrome 拡張機能のストレージを使います。クラウド同期は開発中です。プロファイルを移行する前に **Settings → Backup** から JSON を書き出し、安全に保管してください。**読み込むと既存のデータが上書きされる**ため、移行先も先にバックアップしてください。
 
----
+## 開発に参加する
 
-## コントリビューション
+開発と動作確認の手順は[貢献ガイド](CONTRIBUTING.md)をご覧ください。[不具合の報告](https://github.com/Boulea7/OpenInfinity/issues)や[機能の提案](https://github.com/Boulea7/OpenInfinity/issues/new)を歓迎します。気に入ったら[スター](https://github.com/Boulea7/OpenInfinity/stargazers)で応援してください。
 
-あらゆる形式のコントリビューションを歓迎します：
-
-- 🐛 バグ報告（[Issues](https://github.com/Boulea7/OpenInfinity/issues)）
-- 💡 機能提案（[Discussions](https://github.com/Boulea7/OpenInfinity/discussions)）
-- 🌐 翻訳の改善（中国語 / 英語 / 日本語）
-- 🔧 コード貢献（Fork → Branch → PR）
-
-PR 提出前に確認してください：
-- `npm run type-check` と `npm run lint` がパスすること
-- 既存のコードスタイルに従うこと（簡潔・冗長なコメントなし）
-- PR の説明に変更の目的を明記すること
-
----
-
-## ライセンス
-
-コード: [MIT License](LICENSE) · ドキュメント: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-
----
-
-<div align="center">
-
-**OpenInfinity** · 新しいタブを再定義し、あなたのプライバシーを守る
-
-このプロジェクトが役立ったなら、⭐ をクリックしてください
-
-</div>
+コードは [MIT ライセンス](LICENSE) で公開しています。ドキュメントは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) で公開しています。

@@ -4,215 +4,61 @@
 
 # OpenInfinity
 
-**安全、透明、功能完整的浏览器新标签页扩展**
-
-Infinity New Tab Pro 的开源隐私优先替代品
-
-<br/>
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-0d0d0d?style=flat-square)](LICENSE)
-[![Chrome Extension](https://img.shields.io/badge/Chrome-Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](#)
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-18c964?style=flat-square)](#贡献)
-[![Stars](https://img.shields.io/github/stars/Boulea7/OpenInfinity?style=flat-square&color=f0a500)](https://github.com/Boulea7/OpenInfinity/stargazers)
-
-<br/>
-
-[English](./README_EN.md) · [日本語](./README_JA.md) · [问题反馈](https://github.com/Boulea7/OpenInfinity/issues) · [功能建议](https://github.com/Boulea7/OpenInfinity/discussions)
+[简体中文](README.md) · [繁體中文](README_ZH-TW.md) · [English](README_EN.md) · [日本語](README_JA.md) · [Русский](README_RU.md)
 
 </div>
 
----
+OpenInfinity 是一款 Chrome 新标签页扩展，为习惯 Infinity New Tab Pro 的用户提供另一种选择。把常用网站拖进文件夹，用自定义搜索引擎查资料，随手记下待办和 Markdown 笔记。
 
-## 为什么需要 OpenInfinity？
+## 从源码安装
 
-2025 年，曾拥有 **430 万用户、评分 4.9/5** 的 Infinity New Tab Pro 被发现植入 **ShadyPanda 恶意软件**，导致：
-
-- 搜索被劫持至 affiliate 网络，用户利益被出卖
-- 浏览历史和 Cookie 遭到静默窃取
-- 广告拦截器和安全插件被远程禁用
-
-OpenInfinity 使命明确：为流失用户提供**功能对等、代码完全开源、永不追踪**的替代品。
-
----
-
-## 预览
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  🔍  在此搜索...                          ⛅ 22°C 晴天  │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│   [GitHub] [Gmail] [YouTube] [Notion]  [+]              │
-│   [Figma]  [Vercel] [Claude]  [Reddit]                   │
-│   📁 工作   📁 学习                                       │
-│                                                          │
-├─────────────────────────────────────────────────────────┤
-│  [待办] [笔记] [天气] [书签] [历史]   📌  ⚙️             │
-└─────────────────────────────────────────────────────────┘
-```
-
----
-
-## 核心特性
-
-### 图标与导航
-
-- **智能网格**：类 iOS 的拖拽排序，500ms 悬停自动合并为文件夹
-- **海量预设**：内置 100+ 主流网站，一键添加
-- **自定义图标**：支持 URL、Emoji、文字、本地图片
-- **弹出面板**：在任意页面通过扩展图标快速添加当前网站（`Ctrl+Shift+A`）
-
-### 壁纸引擎
-
-| 来源 | 说明 |
-|------|------|
-| Unsplash | 高质量摄影作品，支持关键词搜索 |
-| Pexels | 免费商业可用图库 |
-| Bing 每日壁纸 | 微软精选，自动更换 |
-| Wallhaven | 二次元 / 风景 / 摄影 |
-| 本地上传 | 使用自己的图片 |
-| 纯色 / 渐变 | 极简风格 |
-
-### 侧边栏微件
-
-- **待办事项**：支持子任务、优先级、截止日期
-- **Markdown 笔记**：CodeMirror 代码高亮、实时预览、PIN 固定
-- **天气**：Open-Meteo / QWeather / OpenWeatherMap 三源可选
-- **书签**：Chrome 书签可视化管理
-- **历史记录**：快速搜索和删除浏览历史
-- **扩展管理**：一键启用/禁用已安装扩展
-
-### 搜索
-
-- 支持 Google、百度、Bing、DuckDuckGo、Brave 等多引擎
-- 自定义添加任意搜索引擎
-- 搜索 URL 始终可见、拒绝劫持
-
-### 个性化设置
-
-- 明暗主题 + 系统自动跟随
-- 时钟样式（数字 / 模拟 / 简约）+ 多时区
-- 布局自定义（列数、图标大小、间距）
-- 极简模式（隐藏所有微件，只留搜索和图标）
-- 动画开关（低性能设备友好）
-- 国际化：中文、英文、日文
-
----
-
-## 隐私承诺
-
-OpenInfinity **绝不**：
-
-- 收集任何用户数据或行为日志
-- 连接自有服务器（无后端、无账号系统）
-- 注入广告、推广或 affiliate 链接
-- 劫持搜索或导航
-- 使用 Google Analytics 或任何第三方统计
-
-OpenInfinity **保证**：
-
-- 所有代码 100% 开源，任何人可审计
-- 数据仅存储于本地 IndexedDB，不上云
-- 所有网络权限为**可选**，功能按需申请
-- 安装时仅需 `storage` + `alarms` 两项基础权限
-
----
-
-## 快速开始
-
-### 方式一：从 Chrome Web Store 安装（即将上线）
-
-> 正在准备上架审核，敬请期待。
-
-### 方式二：手动加载（立即可用）
+准备好 `Node.js` 和 npm。
 
 ```bash
-# 1. 克隆仓库
 git clone https://github.com/Boulea7/OpenInfinity.git
 cd OpenInfinity
-
-# 2. 安装依赖
-npm install
-
-# 3. 构建
+npm ci
 npm run build
 ```
 
-然后在 Chrome 中：
-1. 打开 `chrome://extensions`
-2. 开启右上角**开发者模式**
-3. 点击**加载已解压的扩展**
-4. 选择项目的 `dist/` 目录
+1. 打开 `chrome://extensions`，开启**开发者模式**，点击**加载已解压的扩展程序**，选择构建生成的 `dist/`。
+2. 新建标签页，点击 ∞ 打开面板。界面默认使用简体中文，可在**设置 → 通用设置 → 语言**切换到英文。
+3. 打开普通 HTTP 或 HTTPS 网页，点击工具栏里的 OpenInfinity，按提示授予读取标签页的权限。确认标题，选择文字、网站图标或本地图片，添加后再开一个新标签页，检查图标能否打开原网页。
 
-新标签页即刻生效。
+也可试用 `Ctrl+Shift+A`（macOS 上为 `Command+Shift+A`）。如有冲突，在 `chrome://extensions/shortcuts` 检查实际绑定。
 
-### 开发模式
+<details>
+<summary>布局示意</summary>
 
-```bash
-npm run dev        # 启动开发服务器（热重载）
-npm run type-check # TypeScript 类型检查
-npm run lint       # ESLint 代码检查
-npm run build      # 生产构建
+```text
+┌────────────────────────────────────────────────────────┐
+│                      ∞     搜索 …                      │
+│                                                        │
+│  [GitHub]    [Gmail]    [YouTube]    [Notion]    [+]   │
+│                                                        │
+│        待办    笔记    书签    历史记录    设置        │
+└────────────────────────────────────────────────────────┘
 ```
 
----
+</details>
 
-## 技术栈
+## 布置新标签页
 
-| 领域 | 技术 |
-|------|------|
-| 框架 | React 18 + TypeScript 5 |
-| 构建 | Vite 5 |
-| 状态 | Zustand |
-| 样式 | Tailwind CSS |
-| 存储 | IndexedDB + Dexie.js |
-| 编辑器 | CodeMirror 6 |
-| 拖拽 | dnd-kit |
-| 富文本 | TipTap |
-| 国际化 | i18next |
-| 标准 | Manifest V3 |
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 整理网站 | 从预设网站中添加图标，拖动排序，再调整网格列数和间距。 |
+| 搜索与查阅 | 切换 Google、百度、Bing 或 DuckDuckGo，按需访问书签和历史记录。 |
+| 个性化 | 切换明暗主题、时钟样式和本地壁纸。在线图片源包括 Unsplash、Pexels 和 Wallhaven。 |
+| 查看天气 | 可选 Open-Meteo、和风天气或 OpenWeatherMap。 |
 
----
+## 数据与权限
 
-## 竞品对比
+[Manifest V3 清单](manifest.json)要求 `storage` 和 `alarms`，标签页、书签、历史记录、扩展管理及列出的站点权限均为可选。搜索词会发送给所选搜索引擎，在线壁纸、网站图标和天气也可能向第三方发起请求。部分服务需按 [.env.example](.env.example) 配置。客户端打包的 `VITE_*` 值可以被读取，切勿放入私钥或发布含敏感配置的构建。
 
-| 产品 | 功能 | 隐私 | 开源 | 中文支持 |
-|------|------|------|------|------|
-| Infinity New Tab Pro | ⭐⭐⭐⭐⭐ | ❌ 恶意软件 | ❌ | ✅ |
-| Momentum | ⭐⭐ | ⭐⭐⭐⭐ | ❌ | ❌ |
-| Tabliss | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ✅ | 一般 |
-| **OpenInfinity** | **⭐⭐⭐⭐⭐** | **⭐⭐⭐⭐⭐** | **✅** | **✅** |
+图标、笔记和设置等数据分布在 IndexedDB、localStorage 和 Chrome 扩展存储中。云同步仍在开发中。更换浏览器配置文件前，请到**设置 → 备份**导出 JSON 并妥善保管。**导入会覆盖现有数据**，请先另存当前备份。
 
----
+## 参与项目
 
-## 贡献
+开发入口和验证步骤见[贡献指南](CONTRIBUTING.md)。欢迎[报告问题](https://github.com/Boulea7/OpenInfinity/issues)、[讨论建议](https://github.com/Boulea7/OpenInfinity/issues/new)或[给项目加星](https://github.com/Boulea7/OpenInfinity/stargazers)。
 
-欢迎所有形式的贡献，包括但不限于：
-
-- 🐛 提交 Bug 报告（[Issues](https://github.com/Boulea7/OpenInfinity/issues)）
-- 💡 提出新功能建议（[Discussions](https://github.com/Boulea7/OpenInfinity/discussions)）
-- 🌐 改进翻译（中/英/日）
-- 🔧 提交代码（Fork → Branch → PR）
-
-提交 PR 前请确保：
-- 通过 `npm run type-check` 和 `npm run lint`
-- 遵循现有代码风格（精简、无冗余注释）
-- PR 描述清晰说明变更目的
-
----
-
-## 许可证
-
-代码采用 [MIT License](LICENSE)，文档采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
-
----
-
-<div align="center">
-
-**OpenInfinity** · 重新定义新标签页，尊重你的隐私
-
-如果这个项目对你有帮助，欢迎点一个 ⭐
-
-</div>
+代码采用 [MIT 许可证](LICENSE)。文档采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。

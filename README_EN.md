@@ -4,215 +4,61 @@
 
 # OpenInfinity
 
-**A secure, transparent, and feature-complete new tab extension**
-
-The open-source, privacy-first alternative to Infinity New Tab Pro
-
-<br/>
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-0d0d0d?style=flat-square)](LICENSE)
-[![Chrome Extension](https://img.shields.io/badge/Chrome-Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](#)
-[![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-18c964?style=flat-square)](#contributing)
-[![Stars](https://img.shields.io/github/stars/Boulea7/OpenInfinity?style=flat-square&color=f0a500)](https://github.com/Boulea7/OpenInfinity/stargazers)
-
-<br/>
-
-[中文](./README.md) · [日本語](./README_JA.md) · [Report Issues](https://github.com/Boulea7/OpenInfinity/issues) · [Feature Requests](https://github.com/Boulea7/OpenInfinity/discussions)
+[简体中文](README.md) · [繁體中文](README_ZH-TW.md) · [English](README_EN.md) · [日本語](README_JA.md) · [Русский](README_RU.md)
 
 </div>
 
----
+OpenInfinity is a Chrome new tab extension for people who like the layout of Infinity New Tab Pro. Group shortcuts into folders, search with a custom engine, and keep tasks and Markdown notes on the same page.
 
-## Why OpenInfinity?
+## Install from source
 
-In 2025, Infinity New Tab Pro — once a beloved extension with **4.3 million users and a 4.9/5 rating** — was discovered to contain the **ShadyPanda malware**, which:
-
-- Silently hijacked searches to affiliate networks
-- Stole browsing history and cookies
-- Remotely disabled ad blockers and security extensions
-
-OpenInfinity is the answer: **feature-equivalent, fully open-source, and zero-tracking.**
-
----
-
-## Preview
-
-```
-┌─────────────────────────────────────────────────────────┐
-│  🔍  Search anything...                    ⛅ 72°F      │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│   [GitHub] [Gmail] [YouTube] [Notion]  [+]              │
-│   [Figma]  [Vercel] [Claude]  [Reddit]                   │
-│   📁 Work   📁 Study                                     │
-│                                                          │
-├─────────────────────────────────────────────────────────┤
-│  [Todo] [Notes] [Weather] [Bookmarks] [History]  ⚙️      │
-└─────────────────────────────────────────────────────────┘
-```
-
----
-
-## Features
-
-### Icons & Navigation
-
-- **Smart grid**: iOS-style drag-and-drop sorting; hover 500ms to merge into folders
-- **100+ presets**: One-click add from a curated library of popular websites
-- **Custom icons**: URL, Emoji, text labels, or local image upload
-- **Quick-add popup**: Add the current page from any tab via `Ctrl+Shift+A`
-
-### Wallpaper Engine
-
-| Source | Description |
-|--------|-------------|
-| Unsplash | High-quality photography, keyword search |
-| Pexels | Free commercial-use image library |
-| Bing Daily | Microsoft's daily pick, auto-rotates |
-| Wallhaven | Anime, scenery, photography |
-| Local Upload | Use your own images |
-| Solid / Gradient | Clean, minimal backgrounds |
-
-### Sidebar Widgets
-
-- **Todo**: Subtasks, priorities, due dates
-- **Markdown Notes**: CodeMirror syntax highlighting, live preview, pinned notes
-- **Weather**: Open-Meteo / QWeather / OpenWeatherMap
-- **Bookmarks**: Visual Chrome bookmark manager
-- **History**: Search and delete browsing history
-- **Extensions**: Enable / disable installed extensions
-
-### Search
-
-- Google, Baidu, Bing, DuckDuckGo, Brave, and more
-- Add any custom search engine
-- Search URLs are always visible — no hijacking, ever
-
-### Customization
-
-- Light / Dark theme + auto system follow
-- Clock styles: digital, analog, minimal; multi-timezone
-- Layout: custom column count, icon size, spacing
-- Minimal mode: hides all widgets, just search and icons
-- Animation toggle (friendly for low-end devices)
-- i18n: Chinese, English, Japanese
-
----
-
-## Privacy Promise
-
-OpenInfinity will **never**:
-
-- Collect any user data or behavior logs
-- Connect to its own servers (no backend, no accounts)
-- Inject ads, promotions, or affiliate links
-- Hijack searches or navigation
-- Use Google Analytics or any third-party tracking
-
-OpenInfinity **guarantees**:
-
-- 100% open-source code, auditable by anyone
-- All data stored locally in IndexedDB, never synced to the cloud
-- All network permissions are **optional** — requested only when a feature needs them
-- Only `storage` + `alarms` are required at install time
-
----
-
-## Getting Started
-
-### Option 1: Chrome Web Store (coming soon)
-
-> Under review. Stay tuned.
-
-### Option 2: Manual Load (available now)
+With Node.js and npm installed, run the following commands.
 
 ```bash
-# 1. Clone the repo
 git clone https://github.com/Boulea7/OpenInfinity.git
 cd OpenInfinity
-
-# 2. Install dependencies
-npm install
-
-# 3. Build
+npm ci
 npm run build
 ```
 
-Then in Chrome:
-1. Open `chrome://extensions`
-2. Enable **Developer mode** (top right)
-3. Click **Load unpacked**
-4. Select the `dist/` directory
+1. Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked** and select the generated `dist/` directory.
+2. Open a new tab and click ∞. The interface starts in Simplified Chinese. Choose **设置 → 通用设置 → 语言 → English** to switch languages.
+3. Visit an HTTP or HTTPS page. Click OpenInfinity in the toolbar and allow tab access if prompted. Check the title, choose text, a favicon or a local image, then add the shortcut. Open a fresh tab and check that the shortcut takes you back to the page.
 
-Your new tab is immediately replaced.
+You can also try `Ctrl+Shift+A` (`Command+Shift+A` on macOS). If another command takes precedence, check the binding at `chrome://extensions/shortcuts`.
 
-### Development
+<details>
+<summary>Example layout</summary>
 
-```bash
-npm run dev        # Dev server with hot reload
-npm run type-check # TypeScript check
-npm run lint       # ESLint
-npm run build      # Production build
+```text
+┌────────────────────────────────────────────────────────┐
+│                     ∞     Search …                     │
+│                                                        │
+│  [GitHub]    [Gmail]    [YouTube]    [Notion]    [+]   │
+│                                                        │
+│   Tasks    Notes    Bookmarks    History    Settings   │
+└────────────────────────────────────────────────────────┘
 ```
 
----
+</details>
 
-## Tech Stack
+## Make the page your own
 
-| Area | Technology |
-|------|------------|
-| Framework | React 18 + TypeScript 5 |
-| Build | Vite 5 |
-| State | Zustand |
-| Styling | Tailwind CSS |
-| Storage | IndexedDB + Dexie.js |
-| Editor | CodeMirror 6 |
-| Drag & Drop | dnd-kit |
-| Rich Text | TipTap |
-| i18n | i18next |
-| Standard | Manifest V3 |
+| Task | Options |
+| --- | --- |
+| Organize sites | Add sites from the catalog, drag to reorder, and adjust grid columns and spacing. |
+| Find a page | Switch between Google, Baidu, Bing and DuckDuckGo, or browse bookmarks and history. |
+| Change the look | Pick a light or dark theme, a clock style and a local wallpaper. Online sources include Unsplash, Pexels and Wallhaven. |
+| Check the forecast | Choose Open-Meteo, QWeather or OpenWeatherMap. |
 
----
+## Permissions and backups
 
-## Comparison
+The [Manifest V3 file](manifest.json) requires `storage` and `alarms`. Access to tabs, bookmarks, history, extension management and listed hosts is optional. Searches send queries to the selected engine. Online wallpapers, favicons and weather may also contact third parties. Some providers require configuration as shown in [.env.example](.env.example). Anyone can read `VITE_*` values bundled into the client. Keep private keys out of these variables and sensitive settings out of distributed builds.
 
-| Product | Features | Privacy | Open Source | Localization |
-|---------|----------|---------|-------------|-------------|
-| Infinity New Tab Pro | ⭐⭐⭐⭐⭐ | ❌ Malware | ❌ | ✅ |
-| Momentum | ⭐⭐ | ⭐⭐⭐⭐ | ❌ | Limited |
-| Tabliss | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ✅ | Limited |
-| **OpenInfinity** | **⭐⭐⭐⭐⭐** | **⭐⭐⭐⭐⭐** | **✅** | **✅** |
+OpenInfinity stores shortcuts, notes and preferences across IndexedDB, localStorage and Chrome extension storage. Cloud sync is still in development. Before switching profiles, export a JSON file under **Settings → Backup** and keep it private. **Importing replaces existing data.** Back up the destination profile first.
 
----
+## Get involved
 
-## Contributing
+See the [contribution guide](CONTRIBUTING.md) for development and verification steps. You can [report a bug](https://github.com/Boulea7/OpenInfinity/issues), [suggest a feature](https://github.com/Boulea7/OpenInfinity/issues/new) or [star the project](https://github.com/Boulea7/OpenInfinity/stargazers).
 
-All contributions are welcome:
-
-- 🐛 Bug reports via [Issues](https://github.com/Boulea7/OpenInfinity/issues)
-- 💡 Feature requests via [Discussions](https://github.com/Boulea7/OpenInfinity/discussions)
-- 🌐 Translation improvements (EN / ZH / JA)
-- 🔧 Code contributions (Fork → Branch → PR)
-
-Before submitting a PR, please ensure:
-- `npm run type-check` and `npm run lint` pass
-- Code follows the existing style (concise, minimal comments)
-- PR description clearly explains the change
-
----
-
-## License
-
-Code: [MIT License](LICENSE) · Documentation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-
----
-
-<div align="center">
-
-**OpenInfinity** · Redefine your new tab. Respect your privacy.
-
-If this project helps you, a ⭐ goes a long way.
-
-</div>
+The code is licensed under the [MIT License](LICENSE). Documentation is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
